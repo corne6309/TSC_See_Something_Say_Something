@@ -1,474 +1,474 @@
 [
- {
-  "id": "1005",
-  "name": "Ballys (El Dorado) Shreveport",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Roger Barco",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1005",
+    "name": "Ballys (El Dorado) Shreveport",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Roger Barco",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 32.519181,
+    "lng": -93.747301,
+    "address": "451 CLYDE FANT PKWY, SHREVEPORT, LA, 71101"
   },
-  "lat": 32.519181,
-  "lng": -93.747301,
-  "address": "451 CLYDE FANT PKWY, SHREVEPORT, LA, 71101"
- },
- {
-  "id": "1055",
-  "name": "Golden Nugget",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Maritzza Odom",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1055",
+    "name": "Golden Nugget",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Maritzza Odom",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 30.222341,
+    "lng": -93.263529,
+    "address": "2550 GOLDEN NUGGET BLVD, LAKE CHARLES, LA, 70601"
   },
-  "lat": 30.222341,
-  "lng": -93.263529,
-  "address": "2550 GOLDEN NUGGET BLVD, LAKE CHARLES, LA, 70601"
- },
- {
-  "id": "1070",
-  "name": "Sams Town Shreveport",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Zawaunyka Washington",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1070",
+    "name": "Sams Town Shreveport",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Zawaunyka Washington",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 32.519679,
+    "lng": -93.747832,
+    "address": "315 CLYDE FANT PKWY, SHREVEPORT, LA, 71101"
   },
-  "lat": 32.519679,
-  "lng": -93.747832,
-  "address": "315 CLYDE FANT PKWY, SHREVEPORT, LA, 71101"
- },
- {
-  "id": "1072",
-  "name": "Foxwoods Casino",
-  "region": "East",
-  "state": "CT",
-  "rvp": "Anibal Fernandez",
-  "manager": "Kalet Garcia Torres",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1072",
+    "name": "Foxwoods Casino",
+    "region": "East",
+    "state": "CT",
+    "rvp": "Anibal Fernandez",
+    "manager": "Kalet Garcia Torres",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 41.473321,
+    "lng": -71.959655,
+    "address": "350 TROLLEY LINE BLVD, LEDYARD, CT, 6338"
   },
-  "lat": 41.473321,
-  "lng": -71.959655,
-  "address": "350 TROLLEY LINE BLVD, LEDYARD, CT, 6338"
- },
- {
-  "id": "1089",
-  "name": "Wind Creek Casino",
-  "region": "East",
-  "state": "PA",
-  "rvp": "Anibal Fernandez",
-  "manager": "Michelle Santos",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": true,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1089",
+    "name": "Wind Creek Casino",
+    "region": "East",
+    "state": "PA",
+    "rvp": "Anibal Fernandez",
+    "manager": "Michelle Santos",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": true,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 40.61391,
+    "lng": -75.358845,
+    "address": "77 Sands Blvd, Bethlehem, PA, 18015"
   },
-  "lat": 40.61391,
-  "lng": -75.358845,
-  "address": "77 Sands Blvd, Bethlehem, PA, 18015"
- },
- {
-  "id": "1092",
-  "name": "Live Casino & Hotel",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Caren Butterworth EVS",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": true,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1092",
+    "name": "Live Casino & Hotel",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Caren Butterworth EVS",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": true,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 32.518664,
+    "lng": -93.722543,
+    "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
   },
-  "lat": 32.518664,
-  "lng": -93.722543,
-  "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
- },
- {
-  "id": "1092-2",
-  "name": "Live Casino & Hotel",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Robin Zamudio HSK",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1092-2",
+    "name": "Live Casino & Hotel",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Robin Zamudio HSK",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 32.518664,
+    "lng": -93.722543,
+    "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
   },
-  "lat": 32.518664,
-  "lng": -93.722543,
-  "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
- },
- {
-  "id": "1093",
-  "name": "Muckleshoot Casino",
-  "region": "West",
-  "state": "WA",
-  "rvp": "Alan Ching",
-  "manager": "Latoya Jackson",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1093",
+    "name": "Muckleshoot Casino",
+    "region": "West",
+    "state": "WA",
+    "rvp": "Alan Ching",
+    "manager": "Latoya Jackson",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 47.289074,
+    "lng": -122.196507,
+    "address": "2402 Auburn Way S, Auburn, WA, 98002"
   },
-  "lat": 47.289074,
-  "lng": -122.196507,
-  "address": "2402 Auburn Way S, Auburn, WA, 98002"
- },
- {
-  "id": "1100",
-  "name": "Osage Casino Downtown Tulsa",
-  "region": "West",
-  "state": "OK",
-  "rvp": "Alan Ching",
-  "manager": "Joshua Goodhue",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "1100",
+    "name": "Osage Casino Downtown Tulsa",
+    "region": "West",
+    "state": "OK",
+    "rvp": "Alan Ching",
+    "manager": "Joshua Goodhue",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 36.205433,
+    "lng": -96.010284,
+    "address": "951 W 36th Street North, Tulsa, OK, 74127"
   },
-  "lat": 36.205433,
-  "lng": -96.010284,
-  "address": "951 W 36th Street North, Tulsa, OK, 74127"
- },
- {
-  "id": "4011",
-  "name": "Hyatt Regency Greenwich",
-  "region": "East",
-  "state": "CT",
-  "rvp": "Anibal Fernandez",
-  "manager": "Jonathan St. Louis",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4011",
+    "name": "Hyatt Regency Greenwich",
+    "region": "East",
+    "state": "CT",
+    "rvp": "Anibal Fernandez",
+    "manager": "Jonathan St. Louis",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 41.047621,
+    "lng": -73.567949,
+    "address": "1800 E PUTNAM AVE, OLD GREENWICH, CT, 6870"
   },
-  "lat": 41.047621,
-  "lng": -73.567949,
-  "address": "1800 E PUTNAM AVE, OLD GREENWICH, CT, 6870"
- },
- {
-  "id": "4014",
-  "name": "Peabody Memphis",
-  "region": "Central",
-  "state": "TN",
-  "rvp": "Harrison Hutchinson",
-  "manager": "Harrison Hutchinson",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": true,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4014",
+    "name": "Peabody Memphis",
+    "region": "Central",
+    "state": "TN",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Harrison Hutchinson",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": true,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 35.142397,
+    "lng": -90.0508,
+    "address": "149 UNION AVE, MEMPHIS, TN, 38103"
   },
-  "lat": 35.142397,
-  "lng": -90.0508,
-  "address": "149 UNION AVE, MEMPHIS, TN, 38103"
- },
- {
-  "id": "4023",
-  "name": "Roosevelt New Orleans",
-  "region": "Central",
-  "state": "LA",
-  "rvp": "Harrison Hutchinson",
-  "manager": "",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4023",
+    "name": "Roosevelt New Orleans",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 29.954088,
+    "lng": -90.071271,
+    "address": "123 BARONNE ST, NEW ORLEANS, LA, 70112"
   },
-  "lat": 29.954088,
-  "lng": -90.071271,
-  "address": "123 BARONNE ST, NEW ORLEANS, LA, 70112"
- },
- {
-  "id": "4154",
-  "name": "Legacy Hotel and IMGA Bradenton",
-  "region": "Florida",
-  "state": "FL",
-  "rvp": "Tayquan Taylor",
-  "manager": "Alina Pichs Martinez",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4154",
+    "name": "Legacy Hotel and IMGA Bradenton",
+    "region": "East",
+    "state": "FL",
+    "rvp": "Anibal Fernandez",
+    "manager": "Alina Pichs Martinez",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 27.444718,
+    "lng": -82.608217,
+    "address": "5450 BOLLETTIERI BLVD, BRADENTON, FL, 34210"
   },
-  "lat": 27.444718,
-  "lng": -82.608217,
-  "address": "5450 BOLLETTIERI BLVD, BRADENTON, FL, 34210"
- },
- {
-  "id": "4169",
-  "name": "1 Hotel Hanalei Bay",
-  "region": "West",
-  "state": "HI",
-  "rvp": "Alan Ching",
-  "manager": "Farhad Khaledi",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4169",
+    "name": "1 Hotel Hanalei Bay",
+    "region": "West",
+    "state": "HI",
+    "rvp": "Alan Ching",
+    "manager": "Farhad Khaledi",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 22.22146,
+    "lng": -159.496433,
+    "address": "5520 Ka Haku Rd, Princeville, HI, 96722"
   },
-  "lat": 22.22146,
-  "lng": -159.496433,
-  "address": "5520 Ka Haku Rd, Princeville, HI, 96722"
- },
- {
-  "id": "4172",
-  "name": "Sea Island Resort GA",
-  "region": "East",
-  "state": "GA",
-  "rvp": "Anibal Fernandez",
-  "manager": "Anibal Fernandez",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4172",
+    "name": "Sea Island Resort GA",
+    "region": "East",
+    "state": "GA",
+    "rvp": "Anibal Fernandez",
+    "manager": "Anibal Fernandez",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 31.180715,
+    "lng": -81.350115,
+    "address": "100 CLOISTER DR, SEA ISLAND, GA, 31561"
   },
-  "lat": 31.180715,
-  "lng": -81.350115,
-  "address": "100 CLOISTER DR, SEA ISLAND, GA, 31561"
- },
- {
-  "id": "4173",
-  "name": "Great Wolf Lodge",
-  "region": "East",
-  "state": "CT",
-  "rvp": "Anibal Fernandez",
-  "manager": "Kalet Garcia Torres",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4173",
+    "name": "Great Wolf Lodge",
+    "region": "East",
+    "state": "CT",
+    "rvp": "Anibal Fernandez",
+    "manager": "Kalet Garcia Torres",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 41.488346,
+    "lng": -71.961914,
+    "address": "201 Great Wolf Drive, Mashantucket, CT, 6338"
   },
-  "lat": 41.488346,
-  "lng": -71.961914,
-  "address": "201 Great Wolf Drive, Mashantucket, CT, 6338"
- },
- {
-  "id": "4174",
-  "name": "The Oxford Hotel",
-  "region": "West",
-  "state": "CO",
-  "rvp": "Alan Ching",
-  "manager": "Alan Ching",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4174",
+    "name": "The Oxford Hotel",
+    "region": "West",
+    "state": "CO",
+    "rvp": "Alan Ching",
+    "manager": "Alan Ching",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 39.752173,
+    "lng": -104.998915,
+    "address": "1600 17th Street, Denver, CO, 80202"
   },
-  "lat": 39.752173,
-  "lng": -104.998915,
-  "address": "1600 17th Street, Denver, CO, 80202"
- },
- {
-  "id": "4177",
-  "name": "Garden of the Gods",
-  "region": "West",
-  "state": "CO",
-  "rvp": "Alan Ching",
-  "manager": "Alan Ching",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4177",
+    "name": "Garden of the Gods",
+    "region": "West",
+    "state": "CO",
+    "rvp": "Alan Ching",
+    "manager": "Alan Ching",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 38.881239,
+    "lng": -104.868856,
+    "address": "3320 Mesa Rd, Colorado Springs, CO, 80904"
   },
-  "lat": 38.881239,
-  "lng": -104.868856,
-  "address": "3320 Mesa Rd, Colorado Springs, CO, 80904"
- },
- {
-  "id": "4181",
-  "name": "JW Marriott Austin",
-  "region": "Central",
-  "state": "TX",
-  "rvp": "Harrison Hutchinson",
-  "manager": "",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4181",
+    "name": "JW Marriott Austin",
+    "region": "Central",
+    "state": "TX",
+    "rvp": "Harrison Hutchinson",
+    "manager": "",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "activeSince": "Q4 2026",
+    "address": "110 E 2nd St, Austin, TX, 78701"
   },
-  "activeSince": "Q4 2026",
-  "address": "110 E 2nd St, Austin, TX, 78701"
- },
- {
-  "id": "4184",
-  "name": "Westgate Resort & Spa",
-  "region": "Florida",
-  "state": "FL",
-  "rvp": "Tayquan Taylor",
-  "manager": "",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4184",
+    "name": "Westgate Resort & Spa",
+    "region": "East",
+    "state": "FL",
+    "rvp": "Anibal Fernandez",
+    "manager": "",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": true,
+      "Golf Carts": false
+    },
+    "activeSince": "Q4 2026",
+    "address": ""
   },
-  "activeSince": "Q4 2026",
-  "address": ""
- },
- {
-  "id": "4185",
-  "name": "Westgate Villas",
-  "region": "East",
-  "state": "",
-  "rvp": "Anibal Fernandez",
-  "manager": "",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "4185",
+    "name": "Westgate Villas",
+    "region": "East",
+    "state": "",
+    "rvp": "Anibal Fernandez",
+    "manager": "",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": true
+    },
+    "activeSince": "Q4 2026",
+    "address": ""
   },
-  "activeSince": "Q4 2026",
-  "address": ""
- },
- {
-  "id": "7022",
-  "name": "Hyatt Regency Pinon Pointe VO",
-  "region": "West",
-  "state": "AZ",
-  "rvp": "Alan Ching",
-  "manager": "Esmeralda Medina Silva",
-  "sections": {
-   "Housekeeping": true,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "7022",
+    "name": "Hyatt Regency Pinon Pointe VO",
+    "region": "West",
+    "state": "AZ",
+    "rvp": "Alan Ching",
+    "manager": "Esmeralda Medina Silva",
+    "sections": {
+      "Housekeeping": true,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 34.866087,
+    "lng": -111.763479,
+    "address": "1 N. STATE ROAD 89A, SEDONA, AZ, 86336"
   },
-  "lat": 34.866087,
-  "lng": -111.763479,
-  "address": "1 N. STATE ROAD 89A, SEDONA, AZ, 86336"
- },
- {
-  "id": "9021",
-  "name": "Linq Promenade Las Vegas",
-  "region": "West",
-  "state": "NV",
-  "rvp": "Alan Ching",
-  "manager": "Andy Galan",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": true,
-   "Kitchen/Stewarding": false,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "9021",
+    "name": "Linq Promenade Las Vegas",
+    "region": "West",
+    "state": "NV",
+    "rvp": "Alan Ching",
+    "manager": "Andy Galan",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": true,
+      "Kitchen/Stewarding": false,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 36.117694,
+    "lng": -115.172778,
+    "address": "3535 LAS VEGAS BLVD S, LAS VEGAS, NV, 89109"
   },
-  "lat": 36.117694,
-  "lng": -115.172778,
-  "address": "3535 LAS VEGAS BLVD S, LAS VEGAS, NV, 89109"
- },
- {
-  "id": "9026",
-  "name": "Southern Hills Hospital",
-  "region": "West",
-  "state": "NV",
-  "rvp": "Alan Ching",
-  "manager": "Alan Ching",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
+  {
+    "id": "9026",
+    "name": "Southern Hills Hospital",
+    "region": "West",
+    "state": "NV",
+    "rvp": "Alan Ching",
+    "manager": "Alan Ching",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 36.070324,
+    "lng": -115.294382,
+    "address": "9300 W Sunset Rd, LAS VEGAS, NV, 89148"
   },
-  "lat": 36.070324,
-  "lng": -115.294382,
-  "address": "9300 W Sunset Rd, LAS VEGAS, NV, 89148"
- },
- {
-  "id": "9028",
-  "name": "Riverside Hospital",
-  "region": "West",
-  "state": "CA",
-  "rvp": "Alan Ching",
-  "manager": "Alan Ching",
-  "sections": {
-   "Housekeeping": false,
-   "EVS": false,
-   "Public Areas": false,
-   "Kitchen/Stewarding": true,
-   "Vehicles": false,
-   "Golf Carts": false
-  },
-  "lat": 33.976231,
-  "lng": -117.378386,
-  "address": "4445 Magnolia Ave, Riverside, CA, 92501"
- }
+  {
+    "id": "9028",
+    "name": "Riverside Hospital",
+    "region": "West",
+    "state": "CA",
+    "rvp": "Alan Ching",
+    "manager": "Alan Ching",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": false,
+      "Public Areas": false,
+      "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 33.976231,
+    "lng": -117.378386,
+    "address": "4445 Magnolia Ave, Riverside, CA, 92501"
+  }
 ]
