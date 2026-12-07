@@ -190,44 +190,6 @@
     "address": "1800 E PUTNAM AVE, OLD GREENWICH, CT, 6870"
   },
   {
-    "id": "4014",
-    "name": "Peabody Memphis",
-    "region": "Central",
-    "state": "TN",
-    "rvp": "Harrison Hutchinson",
-    "manager": "Harrison Hutchinson",
-    "sections": {
-      "Housekeeping": true,
-      "EVS": true,
-      "Public Areas": false,
-      "Kitchen/Stewarding": true,
-      "Vehicles": false,
-      "Golf Carts": false
-    },
-    "lat": 35.142397,
-    "lng": -90.0508,
-    "address": "149 UNION AVE, MEMPHIS, TN, 38103"
-  },
-  {
-    "id": "4023",
-    "name": "Roosevelt New Orleans",
-    "region": "Central",
-    "state": "LA",
-    "rvp": "Harrison Hutchinson",
-    "manager": "",
-    "sections": {
-      "Housekeeping": false,
-      "EVS": false,
-      "Public Areas": true,
-      "Kitchen/Stewarding": true,
-      "Vehicles": false,
-      "Golf Carts": false
-    },
-    "lat": 29.954088,
-    "lng": -90.071271,
-    "address": "123 BARONNE ST, NEW ORLEANS, LA, 70112"
-  },
-  {
     "id": "4154",
     "name": "Legacy Hotel and IMGA Bradenton",
     "region": "East",
