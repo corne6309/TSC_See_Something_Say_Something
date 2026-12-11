@@ -96,26 +96,7 @@
   },
   {
     "id": "1092",
-    "name": "Live Casino & Hotel",
-    "region": "Central",
-    "state": "LA",
-    "rvp": "Harrison Hutchinson",
-    "manager": "Caren Butterworth EVS",
-    "sections": {
-      "Housekeeping": false,
-      "EVS": true,
-      "Public Areas": false,
-      "Kitchen/Stewarding": false,
-      "Vehicles": false,
-      "Golf Carts": false
-    },
-    "lat": 32.518664,
-    "lng": -93.722543,
-    "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
-  },
-  {
-    "id": "1092-2",
-    "name": "Live Casino & Hotel",
+    "name": "Live Casino & Hotel - Housekeeping",
     "region": "Central",
     "state": "LA",
     "rvp": "Harrison Hutchinson",
@@ -125,6 +106,25 @@
       "EVS": false,
       "Public Areas": false,
       "Kitchen/Stewarding": true,
+      "Vehicles": false,
+      "Golf Carts": false
+    },
+    "lat": 32.518664,
+    "lng": -93.722543,
+    "address": "711 DIAMON JACKS BLVD, BOSSIER CITY, LA, 71111"
+  },
+  {
+    "id": "1092_2",
+    "name": "Live Casino & Hotel - EVS",
+    "region": "Central",
+    "state": "LA",
+    "rvp": "Harrison Hutchinson",
+    "manager": "Caren Butterworth EVS",
+    "sections": {
+      "Housekeeping": false,
+      "EVS": true,
+      "Public Areas": false,
+      "Kitchen/Stewarding": false,
       "Vehicles": false,
       "Golf Carts": false
     },
@@ -340,7 +340,7 @@
     "address": ""
   },
   {
-    "id": "4185",
+    "id": "4186",
     "name": "Westgate Villas",
     "region": "East",
     "state": "",
